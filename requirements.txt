@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit_learn
+hazm
+torch
+transformers
+gradio
+matplotlib
+accelerate
